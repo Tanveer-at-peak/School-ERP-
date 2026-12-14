@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "outDir": ".tmp-test",
+    "module": "commonjs",
+    "moduleResolution": "node10",
+    "ignoreDeprecations": "6.0",
+    "types": ["node"],
+    "rootDir": "."
+  },
+  "include": ["tests/**/*.ts", "src/lib_new/**/*.ts"],
+  "exclude": ["node_modules", ".tmp-test", "src/lib", "src/lib/**"]
+}
